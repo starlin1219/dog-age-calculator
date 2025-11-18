@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>🐶 妙麗歲數計算機</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card" role="main">
+      <h1>
+        <span class="emoji" aria-hidden="true">🐶</span>
+        妙麗歲數計算機
+      </h1>
+
+      <div class="row">
+        <div class="field">
+          <label for="birth">狗狗的出生日期</label>
+          <!-- HTML 的 date 內部格式為 yyyy-mm-dd -->
+          <input id="birth" type="date" aria-describedby="hint" />
+        </div>
+        <button id="calc" class="btn" type="button">開始計算</button>
+      </div>
+
+      <div id="error" class="error" role="alert"></div>
+
+      <div id="result" class="result" aria-live="polite">
+        <!-- 計算結果會插入到這裡 -->
+      </div>
+
+      <div class="src">
+        <div><b>人狗歲數換算依據（常見獸醫指引）：</b></div>
+        <ol>
+          <li>
+            American Kennel Club. “How to Calculate Dog Years to Human Years” —
+            1 狗歲 ≈ 15 人歲；第 2 年 +9；之後每年 +5。
+          </li>
+          <li>
+            American Veterinary Medical Association (AVMA). “Pet Aging Charts /
+            How old is my pet in people years?” — 與上同一套近似換算供大眾參考。
+          </li>
+        </ol>
+      </div>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

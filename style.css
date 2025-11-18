@@ -1,0 +1,126 @@
+:root {
+  --brand: #4f75ff;
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --bg: #f5f7fb;
+  --ring: #c7d2fe;
+  --radius: 14px;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", ui-sans-serif, system-ui, Arial;
+  background: var(--bg);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.card {
+  width: min(560px, 92vw);
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 24px rgba(22, 34, 71, 0.08);
+  padding: 20px 20px 16px;
+  border: 1px solid #eef2ff;
+}
+h1 {
+  margin: 0 0 14px;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+h1 .emoji {
+  font-size: 24px;
+}
+label {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.row .btn {
+  margin-left: auto;
+}
+input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+  font: inherit;
+  color: var(--ink);
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+  min-width: 220px;
+  background: #fff;
+}
+input[type="date"]:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px var(--ring);
+}
+.btn {
+  cursor: pointer;
+  border: 0;
+  background: var(--brand);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: transform 0.04s ease, filter 0.2s ease;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+.hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.result {
+  display: none;
+  margin-top: 16px;
+  border-top: 1px dashed #e5e7eb;
+  padding-top: 12px;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 12px;
+  line-height: 1.8;
+}
+.result b {
+  font-weight: 900;
+}
+.error {
+  background: #fff0f0;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  display: none;
+}
+.src {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #4b5563;
+}
+.src a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+.src a:hover {
+  text-decoration: underline;
+}
